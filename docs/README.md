@@ -1,11 +1,25 @@
 # Documentação do projeto
 
-Versão 0.3.2 — 05/12/2026.
+Versão 0.3.3 — 05/12/2026.
 
-- [README principal](../README.md): narrativa técnica, arquitetura, figuras numeradas abertas por padrão, resultados e apêndice de código com explicações e blocos recolhíveis; roteiro didático por serviço e diagramas de referência nos laboratórios.
-- [Inventário Labs 01 e 02](inventario-evidencias-labs-01-02.md): cada captura, correspondência e lacuna.
-- [Roteiro Lab 01](roteiro-capturas-lab-01.md) e [Roteiro Lab 02](roteiro-capturas-lab-02.md): atualizados após coleta.
-- [Plano mestre](../Oque_Iremos_Fazer_Para_Documentar.md): planejamento original e atualização de execução.
-- [Políticas](../policies/README.md) e [Testes Lab 01](../tests/lab-01/resultados.md) / [Testes Lab 02](../tests/lab-02/resultados.md).
+[← Página inicial](../README.md)
 
-Labs 03 e 04: estrutura existente, coleta detalhada e revisão final pendentes. Não inventar capturas ou resultados. A revisão de privacidade dos originais e autorização de material didático é necessária antes da divulgação ampliada.
+## Capítulos
+
+| Capítulo | Conteúdo |
+|---|---|
+| [Lab 01](../labs/lab-01/README.md) | Ingestão HTTP, configuração, evidências, testes e códigos |
+| [Lab 02](../labs/lab-02/README.md) | Ingestão S3, integração, evidências, testes e código |
+| [Lab 03](../labs/lab-03/README.md) | Processamento central — detalhamento pendente |
+| [Lab 04](../labs/lab-04/README.md) | Operações e resiliência — detalhamento pendente |
+
+## Referências compartilhadas
+
+- [Conceitos fundamentais](conceitos-fundamentais.md)
+- [Inventário Labs 01 e 02](inventario-evidencias-labs-01-02.md)
+- [Roteiro Lab 01](roteiro-capturas-lab-01.md) e [Roteiro Lab 02](roteiro-capturas-lab-02.md)
+- [Plano mestre](../Oque_Iremos_Fazer_Para_Documentar.md)
+- [Políticas](../policies/README.md)
+- [Testes Lab 01](../tests/lab-01/resultados.md) e [Testes Lab 02](../tests/lab-02/resultados.md)
+
+A documentação detalhada está nos capítulos, com imagens abertas e código integral recolhível. A revisão de privacidade e autorização de publicação das referências didáticas permanece pendente.

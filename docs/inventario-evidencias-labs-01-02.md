@@ -1,13 +1,13 @@
 # Inventário de evidências — Labs 01 e 02
 
-Data da revisão: 05/12/2026. O push do aluno continha 67 imagens: 30 PNG do Lab 01, 35 PNG do Lab 02 e 2 WEBP de arquitetura. Todos os blobs foram movidos, preservando os nomes e os bytes. As 65 capturas foram abertas e avaliadas visualmente. Revisão v0.3.1: 59 imagens são exibidas diretamente no README; seis ficam descritas por privacidade. Os diagramas de referência foram vistos durante a coleta. Uma captura pode conter mais de uma tela ou ter sido coletada retrospectivamente.
+Data da revisão: 05/12/2026. O push do aluno continha 67 imagens: 30 PNG do Lab 01, 35 PNG do Lab 02 e 2 WEBP de arquitetura. Todos os blobs foram movidos, preservando os nomes e os bytes. As 65 capturas foram abertas e avaliadas visualmente. Revisão v0.3.1: 59 imagens são exibidas diretamente nos READMEs individuais; seis ficam descritas por privacidade. Os diagramas de referência foram vistos durante a coleta. Uma captura pode conter mais de uma tela ou ter sido coletada retrospectivamente.
 
 | Laboratório | Etapas originais | Cobertura direta de etapas | Arquivos de captura | Substituições | Ausentes |
 |---|---:|---:|---:|---:|---:|
 | 01 | 32 | 29 capturadas (incluindo 020, registro JSON) | 30 (inclui extra 033) | 2 códigos | 1 (031) |
 | 02 | 47 | 33 etapas com captura | 35 (032 em três partes) | 9 (8 código + 1 política) | 5 |
 
-Não confundir quantidade de arquivos com quantidade de testes comprovados. Em particular, 036/037 não exibem o sucesso final prometido pelos nomes. A 046 registra três itens, não dois. A 032 do Lab 01 e a 007 do Lab 02 contêm nomes de terceiros; as imagens 010, 011, 012 e 045 do Lab 02 contêm dados pessoais e/ou link de cancelamento. O README evita a exposição direta dessas seis capturas; os arquivos permanecem públicos no Git por terem sido enviados no push do aluno. É necessária uma revisão de privacidade (inclusive histórico Git, se necessário); não foram alterados os bytes das capturas, a visibilidade do repositório ou o ambiente AWS.
+Não confundir quantidade de arquivos com quantidade de testes comprovados. Em particular, 036/037 não exibem o sucesso final prometido pelos nomes. A 046 registra três itens, não dois. A 032 do Lab 01 e a 007 do Lab 02 contêm nomes de terceiros; as imagens 010, 011, 012 e 045 do Lab 02 contêm dados pessoais e/ou link de cancelamento. Os READMEs dos laboratórios evitam a exposição direta dessas seis capturas; os arquivos permanecem públicos no Git por terem sido enviados no push do aluno. É necessária uma revisão de privacidade (inclusive histórico Git, se necessário); não foram alterados os bytes das capturas, a visibilidade do repositório ou o ambiente AWS.
 
 ## Lab 01
 
@@ -105,7 +105,7 @@ Não confundir quantidade de arquivos com quantidade de testes comprovados. Em p
 
 - `assets/architectures/overview/lab-01-04-arquitetura-completa-serverless.webp`: referência geral fornecida no primeiro dia.
 - `assets/architectures/lab-02/lab-02-arquitetura-ingestao-arquivos-s3.webp`: segunda referência, também mostrando o sistema completo.
-- Diagramas autorais Mermaid no README; referências didáticas não incorporadas à narrativa até confirmar autorização de publicação. Os arquivos originais foram preservados.
+- Diagramas autorais Mermaid no README principal e nos capítulos. As referências didáticas foram incorporadas aos respectivos capítulos na v0.3.2 e a referência geral também aparece no README principal na v0.3.3, com atribuição à Escola da Nuvem. A autorização de publicação não foi verificada. Os arquivos originais foram preservados.
 
 ## Próximos passos
 

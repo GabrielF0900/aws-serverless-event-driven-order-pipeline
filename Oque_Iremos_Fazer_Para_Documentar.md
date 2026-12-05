@@ -386,3 +386,11 @@ O presente plano deverá ser atualizado conforme avançarmos. O README principal
 - Aprofundadas as 16 etapas dos Labs 01/02; adicionado glossário introdutório, guias de leitura dos códigos e exemplos didáticos separados dos resultados reais.
 - Incorporadas as duas imagens de referência fornecidas no início dos respectivos laboratórios, conforme solicitação do autor, com atribuição à Escola da Nuvem e indicação de que mostram o fluxo completo. Autorização de publicação não verificada.
 - Somente os quatro blocos integrais do apêndice voltaram a ser recolhíveis. As 59 capturas já exibidas seguem abertas; seis originais continuam reservados por privacidade. Nenhum código, política ou imagem foi alterado. Os outros repositórios foram consultados como inspiração, sem alterações.
+
+
+## 15. Modularização — v0.3.3 (05/12/2026)
+
+- README principal passou a apresentar o sistema, arquitetura geral, navegação, integração dos capítulos, resultados e limites. Os quatro capítulos estão em labs/lab-01..04/README.md, com links anterior/próximo/início e tabelas de recursos herdados/criados.
+- A documentação detalhada dos Labs 01 e 02, suas 59 capturas visíveis, duas arquiteturas de referência, quatro blocos de código recolhíveis e guias de leitura foram transferidos, sem duplicar ou modificar imagens, código e políticas. Conceitos comuns foram centralizados em docs/conceitos-fundamentais.md.
+- Capítulos 03/04 têm resumo do fluxo e resultados registrados, não documentação completa; imagens, códigos e políticas ainda pendentes de incorporação. Não inventar evidências.
+- Roteiros históricos e estrutura assets/src/policies/tests preservados. Privacidade dos originais e autorização de publicação permanecem pendentes.
