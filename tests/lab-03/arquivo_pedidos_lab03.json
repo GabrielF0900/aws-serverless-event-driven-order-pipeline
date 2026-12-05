@@ -1,0 +1,17 @@
+{
+  "metadata_arquivo": {
+    "data_geracao": "2026-12-04"
+  },
+  "lista_pedidos": [
+    {
+      "id_pedido_arquivo": "s3P003-gabrielfalcao",
+      "id_cliente_arquivo": "clienteS3-ABC",
+      "itens_pedido_arquivo": [
+        {
+          "sku": "PROD-S3-001",
+          "qtd": 10
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-Serverless-FF9900)
 ![Event driven](https://img.shields.io/badge/Arquitetura-Event--Driven-7C3AED)
-![Documentação](https://img.shields.io/badge/Documentação-v0.3.3-blue)
+![Documentação](https://img.shields.io/badge/Documentação-v0.4-blue)
 
 ## Resumo executivo
 
@@ -17,7 +17,7 @@
 | **Problema** | Receber pedidos individuais via HTTP ou em lote via arquivos JSON, sem duplicar a lógica de validação e sem manter o cliente esperando pelo processamento inteiro. |
 | **Stack** | Python 3.12 · Boto3 · API Gateway REST · Lambda · SQS FIFO/Standard · EventBridge Classic · S3 · DynamoDB · SNS · IAM · CloudWatch. |
 | **Resultado registrado** | Entrada HTTP até publicação de evento, histórico de arquivos e alerta por e-mail, processamento e operações de pedidos registrados nos testes dos quatro laboratórios. |
-| **Estado da documentação** | Labs 01 e 02 detalhados; capítulos 03 e 04 preparados para receber configurações, códigos e evidências. |
+| **Estado da documentação** | Labs 01, 02 e 03 detalhados, com lacunas registradas; capítulo 04 preparado para receber configurações, códigos e evidências. |
 
 Ambiente educacional na região us-east-1; não é um sistema em produção nem um benchmark de escala. Se você está conhecendo AWS agora, comece pelo [guia de conceitos fundamentais](./docs/conceitos-fundamentais.md). Não precisa decorar todos os nomes de serviços antes de entender a ideia.
 
@@ -27,7 +27,7 @@ Ambiente educacional na região us-east-1; não é um sistema em produção nem 
 |---|---|---|
 | [01 — Ingestão via API REST](./labs/lab-01/README.md) | Entrada HTTP, pré-validação, FIFO, validação e publicação de eventos | Documentado |
 | [02 — Ingestão de arquivos S3](./labs/lab-02/README.md) | Segunda entrada, normalização, histórico e alerta | Documentado com lacunas registradas |
-| [03 — Processamento central](./labs/lab-03/README.md) | Regra, fila de pendentes, Lambda 04 e tabela de pedidos | Implementação registrada; detalhamento pendente |
+| [03 — Processamento central](./labs/lab-03/README.md) | Regra, fila de pendentes, Lambda 04 e tabela de pedidos | Documentado com lacunas registradas |
 | [04 — Operações e resiliência](./labs/lab-04/README.md) | Cancelamento, alteração e recuperação após falha controlada | Implementação registrada; detalhamento pendente |
 
 [Arquitetura](#contexto-e-arquitetura) · [Integração dos capítulos](#integracao) · [Resultados e limites](#resultados-e-limites) · [Organização](#organizacao-e-creditos)
@@ -65,7 +65,7 @@ flowchart LR
         SNS --> E[Email]
     end
     L03 -->|pedidos normalizados| QF
-    subgraph L34["Labs 03 e 04 — documentação pendente"]
+    subgraph L34["Labs 03 e 04 — processamento e operações"]
         P[SQS pendentes] --> LP[Lambda 04]
         P -.-> DP[DLQ pendentes]
         CA[SQS cancelamento] --> LC[Lambda 05]
@@ -111,7 +111,7 @@ O S3 guarda o arquivo e avisa a fila Standard. A Lambda 03 baixa o JSON, adapta 
 
 Uma regra seleciona NovoPedidoValidado, encaminha à fila de pendentes e aciona a Lambda 04 para gravar na tabela de pedidos. **O que entregamos:** registros que podem ser atualizados no capítulo seguinte.
 
-[Leia o capítulo 03 →](./labs/lab-03/README.md)
+[Leia o passo a passo do Lab 03 →](./labs/lab-03/README.md)
 
 ### 04 · O ciclo de vida do pedido
 
@@ -146,6 +146,8 @@ A reutilização do pipeline foi o principal aprendizado. A entrada pode mudar s
 | Arquivo válido → DynamoDB | Capturas 038/046 | Status do arquivo não garante sucesso de cada pedido |
 | Arquivo inválido → DynamoDB/SNS | Capturas 044/045 e histórico | Logs específicos 042/043 indisponíveis |
 | Estado final das filas de arquivos | Não recuperado | Não afirmar contagem final |
+| Lab 03: roteamento e consumo | Capturas 017/018/020/021 e registros históricos | Lote 10 observado; métricas da regra não recuperadas |
+| Lab 03: pedidos API e S3 persistidos | Registros de 04/12; foto 030 posterior | Status original comprovado em texto, não no recorte posterior |
 
 ### Próximas melhorias — ideias, não entregas realizadas
 
@@ -161,9 +163,9 @@ A reutilização do pipeline foi o principal aprendizado. A entrada pode mudar s
 
 Este exercício ajuda a entender desenvolvimento com SDK, invocação Lambda, integração proxy, processamento de eventos, SQS, deduplicação, políticas IAM, DynamoDB, SNS, monitoramento e investigação de falhas. Não é uma cobertura integral do exame nem uma alegação de aprovação. A melhor parte de aprender é conseguir explicar por que a arquitetura funciona — e reconhecer o que ainda não se sabe.
 
-### Resultados registrados dos capítulos seguintes
+### Resultados registrados dos Labs 03 e 04
 
-No histórico de 04/12/2026, os testes dos Labs 03 e 04 registraram processamento de pedidos vindos da API e do S3, cancelamento e alteração de pedidos distintos e recuperação da Lambda 04. As capturas e os códigos desses dois capítulos ainda serão incorporados. Consulte seus READMEs para acompanhar o estado documental. Não confundimos relato de execução com evidência visual já coletada.
+No histórico de 04/12/2026, os testes dos Labs 03 e 04 registraram processamento de pedidos vindos da API e do S3, cancelamento e alteração de pedidos distintos e recuperação da Lambda 04. O Lab 03 já tem 23 capturas revisadas, arquitetura, código, políticas e testes documentados. O detalhamento do Lab 04 ainda será incorporado. Consulte seus READMEs para acompanhar o estado documental. Não confundimos relato de execução com evidência visual já coletada.
 
 <a id="organizacao-e-creditos"></a>
 
@@ -174,7 +176,7 @@ README.md                     # apresentação e navegação
 labs/
   lab-01/README.md             # guia detalhado de API REST
   lab-02/README.md             # guia detalhado de S3
-  lab-03/README.md             # processamento central (a completar)
+  lab-03/README.md             # guia detalhado de processamento central
   lab-04/README.md             # operações (a completar)
 assets/
   architectures/              # diagramas de referência
@@ -187,7 +189,8 @@ Oque_Iremos_Fazer_Para_Documentar.md
 ```
 
 - [Guia para iniciantes](./docs/conceitos-fundamentais.md)
-- [Inventário de evidências e lacunas](./docs/inventario-evidencias-labs-01-02.md)
+- [Inventário de evidências — Labs 01 e 02](./docs/inventario-evidencias-labs-01-02.md)
+- [Inventário de evidências — Lab 03](./docs/inventario-evidencias-lab-03.md)
 - [Roteiros e documentação complementar](./docs/README.md)
 - [Políticas e instruções de sanitização](./policies/README.md)
 - [Plano mestre](./Oque_Iremos_Fazer_Para_Documentar.md)
@@ -201,13 +204,14 @@ Os códigos integrais estão nos respectivos capítulos, com explicação de cad
 - <a id="codigo-lambda-01"></a> [Lambda 01 — pré-validação](./labs/lab-01/README.md#codigo-lambda-01)
 - <a id="codigo-lambda-02"></a> [Lambda 02 — validação](./labs/lab-01/README.md#codigo-lambda-02)
 - <a id="codigo-lambda-03"></a> [Lambda 03 — arquivos](./labs/lab-02/README.md#codigo-lambda-03)
+- [Lambda 04 — processamento central](./labs/lab-03/README.md#codigo-lambda-04)
 - <a id="codigo-politica-sqs"></a> [Política de acesso SQS](./labs/lab-02/README.md#codigo-politica-sqs)
 
 > [!IMPORTANT]
-> As capturas são retrospectivas e algumas contêm identificadores, dados pessoais ou recursos de terceiros. Seis originais não são exibidos nos capítulos; permanecem no Git desde o push inicial. A revisão de privacidade dos arquivos e do histórico, bem como a autorização de publicação dos diagramas da escola, ainda estão pendentes. Não utilize os endpoints do sandbox como ambiente de testes público.
+> As capturas são retrospectivas e algumas contêm identificadores, dados pessoais ou recursos de terceiros. Sete originais não são exibidos nos capítulos; permanecem no Git desde o push inicial. A revisão de privacidade dos arquivos e do histórico, bem como a autorização de publicação dos diagramas da escola, ainda estão pendentes. Não utilize os endpoints do sandbox como ambiente de testes público.
 
 Projeto desenvolvido por Gabriel Falcão durante a Semana do Desenvolvedor da Escola da Nuvem. Agradeço à equipe e professores da escola pelo ambiente de aprendizado e pelos exercícios. Códigos são as versões registradas pelo aluno; não são apresentados como software de produção. O material didático e os diagramas fornecidos pela escola não são de autoria do aluno; a publicação e a reutilização de materiais de terceiros dependem das permissões aplicáveis. Esta documentação é um relato técnico próprio, com analogias e explicações elaboradas a partir do trabalho realizado.
 
 Se você chegou até aqui, obrigado por acompanhar o diário de bordo! Se encontrar um erro técnico ou uma melhoria possível, a sugestão é bem-vinda. A nuvem tem bastante espaço — inclusive para aprender com os erros. ☁️
 
-**Versão documental 0.3.3 · 05/12/2026 — documentação modular.** O README principal apresenta o sistema e os quatro capítulos aprofundam a jornada. A próxima atualização completa as evidências, códigos e explicações dos Labs 03 e 04.
+**Versão documental 0.4 · 05/12/2026 — Lab 03 documentado.** O README principal apresenta o sistema e os capítulos aprofundam a jornada. A próxima atualização completa o Lab 04.

@@ -1,3 +1,5 @@
 # Políticas IAM e de recurso
 
 Os JSONs dos Labs 01 e 02 reproduzem as permissões registradas nas capturas 002/005 (Lab 01), 024/033 (Lab 02) e na política SQS enviada em texto pelo aluno (Lab 02, evidência 030). O ID da conta foi substituído por `000000000000` em todos os ARNs e condições; são referências documentais, não políticas prontas para aplicar. A política AWSLambdaBasicExecutionRole é gerenciada pela AWS e não foi copiada. As relações de confiança são evidências separadas. Não atribua essas políticas a uma conta sem revisar nomes, escopo e principal.
+
+No Lab 03, os arquivos [lambda-trust-policy.json](lab-03/lambda-trust-policy.json), [lambda-sqs-dynamodb-policy.json](lab-03/lambda-sqs-dynamodb-policy.json) e [sqs-resource-based-policy.json](lab-03/sqs-resource-based-policy.json) foram transcritos das fotos 002, 003 e 008. Os IDs de conta foram substituídos onde aplicável. A role de entrega EventBridge é documentada pela foto 021, sem transcrever uma política interna não recuperada.

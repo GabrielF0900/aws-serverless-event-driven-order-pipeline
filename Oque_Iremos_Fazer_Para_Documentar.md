@@ -394,3 +394,12 @@ O presente plano deverá ser atualizado conforme avançarmos. O README principal
 - A documentação detalhada dos Labs 01 e 02, suas 59 capturas visíveis, duas arquiteturas de referência, quatro blocos de código recolhíveis e guias de leitura foram transferidos, sem duplicar ou modificar imagens, código e políticas. Conceitos comuns foram centralizados em docs/conceitos-fundamentais.md.
 - Capítulos 03/04 têm resumo do fluxo e resultados registrados, não documentação completa; imagens, códigos e políticas ainda pendentes de incorporação. Não inventar evidências.
 - Roteiros históricos e estrutura assets/src/policies/tests preservados. Privacidade dos originais e autorização de publicação permanecem pendentes.
+
+
+## 16. Laboratório 03 — v0.4 (05/12/2026)
+
+- 23 capturas numeradas revisadas visualmente e um diagrama recebido. Capturas permanecem em assets/screenshots/lab-03; arquitetura movida para assets/architectures/lab-03 com o mesmo blob Git.
+- README individual aprofundado: identidade, SQS, DynamoDB, permissões, Lambda, EventBridge, testes e aprendizados. 22 imagens abertas e uma reservada por privacidade. Foto 019 coberta por 018, seis outras ausentes.
+- Configuração observada: batch size 10 em vez do 1 planejado; visibilidade 70 s e três recebimentos máximos confirmados. Foto 030 posterior ao Lab 04; resultados originais preservados em texto, não reconstruídos.
+- Código da Lambda 04 restaurado (sem falha temporária); três políticas transcritas e sanitizadas, padrão de evento, dois payloads e resultados históricos. Nenhuma mudança na AWS; sem alegação de teste de redirecionamento à DLQ.
+- README principal e índice de docs atualizados. Labs 01/02 mantidos; Lab 04 ainda pendente. Revisão de privacidade e autorização das referências didáticas continuam pendentes.

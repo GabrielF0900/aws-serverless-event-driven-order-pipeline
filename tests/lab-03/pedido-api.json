@@ -1,0 +1,10 @@
+{
+  "pedidoId": "apiP001-gabrielfalcao",
+  "clienteId": "clienteAPI-XYZ-gabrielfalcao",
+  "itens": [
+    {
+      "item": "Produto X API",
+      "qtd": 1
+    }
+  ]
+}
