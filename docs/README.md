@@ -1,8 +1,8 @@
 # Documentação do projeto
 
-Versão 0.3 — 05/12/2026.
+Versão 0.3.1 — 05/12/2026.
 
-- [README principal](../README.md): narrativa técnica, arquitetura, código, evidências e resultados.
+- [README principal](../README.md): narrativa técnica, arquitetura, figuras numeradas abertas por padrão, resultados e apêndice de código.
 - [Inventário Labs 01 e 02](inventario-evidencias-labs-01-02.md): cada captura, correspondência e lacuna.
 - [Roteiro Lab 01](roteiro-capturas-lab-01.md) e [Roteiro Lab 02](roteiro-capturas-lab-02.md): atualizados após coleta.
 - [Plano mestre](../Oque_Iremos_Fazer_Para_Documentar.md): planejamento original e atualização de execução.

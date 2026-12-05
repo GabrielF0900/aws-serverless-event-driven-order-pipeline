@@ -369,3 +369,12 @@ O presente plano deverá ser atualizado conforme avançarmos. O README principal
 - Implementação dos Labs 03 e 04 realizada em 04/12; coleta documental detalhada pendente. DLQ do teste final não comprovada. Nenhum recurso AWS modificado nesta atualização.
 - Originais com identificadores, e-mail/link de cancelamento e nomes de terceiros continuam no repositório desde o push; não foram republicados como imagens destacadas. Revisão de privacidade e autorização das referências da escola segue pendente, inclusive histórico Git.
 - Próximo: sincronizar cópia local, coletar Labs 03/04 ainda disponíveis e finalizar v0.4/v0.5/v1.0 sem inventar lacunas.
+
+
+## 13. Revisão visual — v0.3.1 (05/12/2026)
+
+- Reorganizado o README principal com hierarquia de títulos, navegação, figuras numeradas, legendas, imagens em uma coluna e caminhos relativos. Nenhum bloco details/summary permanece; código integral no apêndice, trechos junto à explicação.
+- 59 das 65 capturas são exibidas diretamente. Seis originais ficam descritos, não incorporados, por conterem e-mail, link de cancelamento ou nomes de terceiros: Lab 01 (032), Lab 02 (007, 010, 011, 012, 045).
+- Confirmada a estrutura física já publicada: 30 imagens em assets/screenshots/lab-01, 35 em assets/screenshots/lab-02, duas referências em assets/architectures/overview e assets/architectures/lab-02; coleta remota vazia. Nenhum blob de imagem foi alterado.
+- Referências de organização: [GitHub — About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes), [Basic formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), [Best practices](https://docs.github.com/en/contributing/writing-for-github-docs/best-practices-for-github-docs), [Diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+- Privacidade, autorização dos diagramas didáticos, coleta dos Labs 03/04 e revisão final continuam pendentes. Nenhum código foi modificado nesta revisão visual.
