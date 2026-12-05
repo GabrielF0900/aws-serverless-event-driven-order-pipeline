@@ -1,8 +1,11 @@
-# Organização da documentação
+# Documentação do projeto
 
-- [Roteiro de capturas do Laboratório 01](roteiro-capturas-lab-01.md)
-- [Roteiro de capturas do Laboratório 02](roteiro-capturas-lab-02.md)
+Versão 0.3 — 05/12/2026.
 
-Laboratórios 03 e 04: estrutura reservada, implementação e documentação pendentes.
+- [README principal](../README.md): narrativa técnica, arquitetura, código, evidências e resultados.
+- [Inventário Labs 01 e 02](inventario-evidencias-labs-01-02.md): cada captura, correspondência e lacuna.
+- [Roteiro Lab 01](roteiro-capturas-lab-01.md) e [Roteiro Lab 02](roteiro-capturas-lab-02.md): atualizados após coleta.
+- [Plano mestre](../Oque_Iremos_Fazer_Para_Documentar.md): planejamento original e atualização de execução.
+- [Políticas](../policies/README.md) e [Testes Lab 01](../tests/lab-01/resultados.md) / [Testes Lab 02](../tests/lab-02/resultados.md).
 
-As capturas devem ser sanitizadas antes de entrar no Git. Os roteiros são um plano, não evidência de testes executados. O README principal será desenvolvido incrementalmente.
+Labs 03 e 04: estrutura existente, coleta detalhada e revisão final pendentes. Não inventar capturas ou resultados. A revisão de privacidade dos originais e autorização de material didático é necessária antes da divulgação ampliada.

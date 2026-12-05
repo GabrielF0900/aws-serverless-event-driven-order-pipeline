@@ -358,3 +358,14 @@ A cada bloco: capturar → salvar → revisar → commit → push → verificar 
 Sincronizar o Antigravity e iniciar pelo Laboratório 01, IAM → Funções → role de pré-validação → Permissões. Capturar nome da role e as políticas AWSLambdaBasicExecutionRole e SQSSendMessageToPedidosFIFO. Salvar em `assets/screenshots/lab-01/001-iam-role-prevalidacao.png`. Prosseguir até a captura 006 antes do primeiro commit do bloco IAM. Em seguida, continuar pelos blocos seguintes e pelo Laboratório 02.
 
 O presente plano deverá ser atualizado conforme avançarmos. O README principal permanece separado, destinado à documentação técnica pública do projeto.
+
+
+## 12. Atualização de execução — 05/12/2026 (v0.3)
+
+- Capturas dos Labs 01 e 02 organizadas em pasta definitiva: 30 e 35 PNG, mais duas referências de arquitetura. Preservados nomes com prefixos lab-01/lab-02 e blobs originais; a pasta coleta ficou vazia.
+- Códigos Python das três funções, cinco políticas sanitizadas, payloads e resultados versionados. README aprofundado com diagramas Mermaid, TL;DR, narrativa, evidências e limitações. Roteiros e inventário atualizados.
+- Mapeamento inicial dos 57 repositórios visíveis e consulta aos READMEs de projetos de referência (especialmente product-catalog, resilient-order-processor, serverless-order-orchestrator, S3 auto-remediator e Nexus). Padrões observados: TL;DR, diário de bordo, analogias, passo a passo e erros reais. Revisão autoral exaustiva de todo o portfólio ainda pendente; não atribuir esta etapa como concluída integralmente.
+- Lab 01: 031 ausente, 020 é captura de registro JSON, 012/024 substituídas pelo código; extra 033. Lab 02: 014–021 e 030 substituídas por texto; 039/040/042/043/047 indisponíveis; 032 dividida em três; 036/037 não mostram conclusão dos envios.
+- Implementação dos Labs 03 e 04 realizada em 04/12; coleta documental detalhada pendente. DLQ do teste final não comprovada. Nenhum recurso AWS modificado nesta atualização.
+- Originais com identificadores, e-mail/link de cancelamento e nomes de terceiros continuam no repositório desde o push; não foram republicados como imagens destacadas. Revisão de privacidade e autorização das referências da escola segue pendente, inclusive histórico Git.
+- Próximo: sincronizar cópia local, coletar Labs 03/04 ainda disponíveis e finalizar v0.4/v0.5/v1.0 sem inventar lacunas.
