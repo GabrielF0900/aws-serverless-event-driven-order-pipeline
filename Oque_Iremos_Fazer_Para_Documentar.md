@@ -378,3 +378,11 @@ O presente plano deverá ser atualizado conforme avançarmos. O README principal
 - Confirmada a estrutura física já publicada: 30 imagens em assets/screenshots/lab-01, 35 em assets/screenshots/lab-02, duas referências em assets/architectures/overview e assets/architectures/lab-02; coleta remota vazia. Nenhum blob de imagem foi alterado.
 - Referências de organização: [GitHub — About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes), [Basic formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), [Best practices](https://docs.github.com/en/contributing/writing-for-github-docs/best-practices-for-github-docs), [Diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 - Privacidade, autorização dos diagramas didáticos, coleta dos Labs 03/04 e revisão final continuam pendentes. Nenhum código foi modificado nesta revisão visual.
+
+
+## 14. Revisão didática — v0.3.2 (05/12/2026)
+
+- Consultados 14 READMEs de referência do portfólio (incluindo projetos AWS, hub de certificações e um projeto Java usado para comparação de apresentação). O padrão aplicado é arquitetura primeiro, explicação para iniciantes, passos no console, motivo de cada configuração, interpretação de evidências e aprendizados.
+- Aprofundadas as 16 etapas dos Labs 01/02; adicionado glossário introdutório, guias de leitura dos códigos e exemplos didáticos separados dos resultados reais.
+- Incorporadas as duas imagens de referência fornecidas no início dos respectivos laboratórios, conforme solicitação do autor, com atribuição à Escola da Nuvem e indicação de que mostram o fluxo completo. Autorização de publicação não verificada.
+- Somente os quatro blocos integrais do apêndice voltaram a ser recolhíveis. As 59 capturas já exibidas seguem abertas; seis originais continuam reservados por privacidade. Nenhum código, política ou imagem foi alterado. Os outros repositórios foram consultados como inspiração, sem alterações.
