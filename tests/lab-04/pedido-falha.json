@@ -1,0 +1,10 @@
+{
+  "pedidoId": "apiP0043-TESTE-FLUXO-AULA-4",
+  "clienteId": "clienteAPI-TRE-gabrielfalcao",
+  "itens": [
+    {
+      "item": "Produto X API",
+      "qtd": 1
+    }
+  ]
+}

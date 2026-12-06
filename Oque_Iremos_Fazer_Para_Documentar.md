@@ -403,3 +403,12 @@ O presente plano deverá ser atualizado conforme avançarmos. O README principal
 - Configuração observada: batch size 10 em vez do 1 planejado; visibilidade 70 s e três recebimentos máximos confirmados. Foto 030 posterior ao Lab 04; resultados originais preservados em texto, não reconstruídos.
 - Código da Lambda 04 restaurado (sem falha temporária); três políticas transcritas e sanitizadas, padrão de evento, dois payloads e resultados históricos. Nenhuma mudança na AWS; sem alegação de teste de redirecionamento à DLQ.
 - README principal e índice de docs atualizados. Labs 01/02 mantidos; Lab 04 ainda pendente. Revisão de privacidade e autorização das referências didáticas continuam pendentes.
+
+
+## 17. Laboratório 04 e integração — v0.5 (06/12/2026)
+
+- Recebidas 32 capturas numeradas e uma arquitetura; revisão visual concluída. Arquitetura movida para assets/architectures/lab-04 sem modificar o blob. Todas as capturas mantidas com nomes originais.
+- Capítulo aprofundado com IAM, filas, Lambdas 05/06, regras, testes e recuperação. Oito imagens ausentes registradas no inventário; logs e status preservados do histórico textual. Ambas as funções têm lote 1, timeout 60 s, filas 70 s e máximo 3 recebimentos. Foto 040 posterior, sem coluna de status.
+- Código integral das duas Lambdas fornecido pelo aluno; seis políticas JSON documentais, dois padrões de eventos, quatro payloads e registro separado da falha temporária. Lambda 04 funcional não alterada. Chegada à DLQ e redrive não comprovados.
+- README principal, índice, guia de conceitos e revisão integrada atualizados: 120 capturas numeradas, 113 incorporadas, quatro diagramas, seis funções. Os quatro capítulos detalhados e interligados. Nenhum recurso AWS alterado.
+- Versão 1.0 reservada à revisão final de publicação, privacidade dos arquivos e histórico e autorização dos diagramas. Não inventar lacunas nem alegar validação em produção.

@@ -1,0 +1,10 @@
+{
+  "pedidoId": "apiP005-RECUPERACAO-gabrielfalcao",
+  "clienteId": "clienteRECUPERACAO-gabrielfalcao",
+  "itens": [
+    {
+      "item": "Produto teste de recuperacao",
+      "qtd": 1
+    }
+  ]
+}

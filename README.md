@@ -7,7 +7,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-Serverless-FF9900)
 ![Event driven](https://img.shields.io/badge/Arquitetura-Event--Driven-7C3AED)
-![Documentação](https://img.shields.io/badge/Documentação-v0.4-blue)
+![Documentação](https://img.shields.io/badge/Documentação-v0.5-blue)
 
 ## Resumo executivo
 
@@ -17,7 +17,7 @@
 | **Problema** | Receber pedidos individuais via HTTP ou em lote via arquivos JSON, sem duplicar a lógica de validação e sem manter o cliente esperando pelo processamento inteiro. |
 | **Stack** | Python 3.12 · Boto3 · API Gateway REST · Lambda · SQS FIFO/Standard · EventBridge Classic · S3 · DynamoDB · SNS · IAM · CloudWatch. |
 | **Resultado registrado** | Entrada HTTP até publicação de evento, histórico de arquivos e alerta por e-mail, processamento e operações de pedidos registrados nos testes dos quatro laboratórios. |
-| **Estado da documentação** | Labs 01, 02 e 03 detalhados, com lacunas registradas; capítulo 04 preparado para receber configurações, códigos e evidências. |
+| **Estado da documentação** | Quatro laboratórios detalhados, com lacunas de evidências registradas. Revisão final de publicação pendente. |
 
 Ambiente educacional na região us-east-1; não é um sistema em produção nem um benchmark de escala. Se você está conhecendo AWS agora, comece pelo [guia de conceitos fundamentais](./docs/conceitos-fundamentais.md). Não precisa decorar todos os nomes de serviços antes de entender a ideia.
 
@@ -28,11 +28,11 @@ Ambiente educacional na região us-east-1; não é um sistema em produção nem 
 | [01 — Ingestão via API REST](./labs/lab-01/README.md) | Entrada HTTP, pré-validação, FIFO, validação e publicação de eventos | Documentado |
 | [02 — Ingestão de arquivos S3](./labs/lab-02/README.md) | Segunda entrada, normalização, histórico e alerta | Documentado com lacunas registradas |
 | [03 — Processamento central](./labs/lab-03/README.md) | Regra, fila de pendentes, Lambda 04 e tabela de pedidos | Documentado com lacunas registradas |
-| [04 — Operações e resiliência](./labs/lab-04/README.md) | Cancelamento, alteração e recuperação após falha controlada | Implementação registrada; detalhamento pendente |
+| [04 — Operações e resiliência](./labs/lab-04/README.md) | Cancelamento, alteração e recuperação após falha controlada | Documentado com lacunas registradas |
 
 [Arquitetura](#contexto-e-arquitetura) · [Integração dos capítulos](#integracao) · [Resultados e limites](#resultados-e-limites) · [Organização](#organizacao-e-creditos)
 
-Cada capítulo contém sua própria explicação progressiva, dependências, arquitetura, configurações, evidências, testes e código, à medida que a documentação é completada. Os códigos e imagens são compartilhados por caminhos relativos, sem duplicação.
+Cada capítulo contém sua própria explicação progressiva, dependências, arquitetura, configurações, evidências, testes e código, com os registros recuperados. Os códigos e imagens são compartilhados por caminhos relativos, sem duplicação.
 
 <a id="contexto-e-arquitetura"></a>
 
@@ -77,6 +77,7 @@ flowchart LR
         LA --> DB
     end
     EB -->|NovoPedidoValidado| P
+    OP[Operações enviadas pelo console] --> EB
     EB -->|CancelarPedido| CA
     EB -->|AlterarPedido| AL
 ```
@@ -117,9 +118,9 @@ Uma regra seleciona NovoPedidoValidado, encaminha à fila de pendentes e aciona 
 
 Eventos distintos de cancelamento e alteração são roteados a filas separadas, e as Lambdas atualizam a mesma tabela do Lab 03. Testamos também a recuperação após uma falha controlada. A DLQ está configurada, mas a chegada da mensagem de teste não foi comprovada.
 
-[Leia o capítulo 04 →](./labs/lab-04/README.md)
+[Leia o passo a passo do Lab 04 →](./labs/lab-04/README.md)
 
-### O que os dois laboratórios têm em comum?
+### O que os dois canais de entrada têm em comum?
 
 | Elemento | Entrada API | Entrada por arquivo |
 |---|---|---|
@@ -148,6 +149,9 @@ A reutilização do pipeline foi o principal aprendizado. A entrada pode mudar s
 | Estado final das filas de arquivos | Não recuperado | Não afirmar contagem final |
 | Lab 03: roteamento e consumo | Capturas 017/018/020/021 e registros históricos | Lote 10 observado; métricas da regra não recuperadas |
 | Lab 03: pedidos API e S3 persistidos | Registros de 04/12; foto 030 posterior | Status original comprovado em texto, não no recorte posterior |
+| Lab 04: cancelamento e alteração | Logs e consulta textual de 04/12; capturas de configuração | CANCELADO e ALTERADO confirmados em pedidos distintos |
+| Lab 04: recuperação | Resposta API e consulta textual de 04/12 | Dois pedidos processados após restauração; chegada à DLQ não comprovada |
+| Lab 04: estado final | Foto 040 de 06/12 | Quatro itens visíveis, status fora do recorte |
 
 ### Próximas melhorias — ideias, não entregas realizadas
 
@@ -165,7 +169,7 @@ Este exercício ajuda a entender desenvolvimento com SDK, invocação Lambda, in
 
 ### Resultados registrados dos Labs 03 e 04
 
-No histórico de 04/12/2026, os testes dos Labs 03 e 04 registraram processamento de pedidos vindos da API e do S3, cancelamento e alteração de pedidos distintos e recuperação da Lambda 04. O Lab 03 já tem 23 capturas revisadas, arquitetura, código, políticas e testes documentados. O detalhamento do Lab 04 ainda será incorporado. Consulte seus READMEs para acompanhar o estado documental. Não confundimos relato de execução com evidência visual já coletada.
+No histórico de 04/12/2026, os testes dos Labs 03 e 04 registraram processamento de pedidos vindos da API e do S3, cancelamento e alteração de pedidos distintos e recuperação da Lambda 04. O Lab 03 tem 23 capturas revisadas e o Lab 04 tem 32, além das arquiteturas, códigos, políticas e testes documentados. Consulte a [revisão integrada](./docs/arquitetura-integrada.md) e os respectivos capítulos. Não confundimos relato de execução com evidência visual já coletada.
 
 <a id="organizacao-e-creditos"></a>
 
@@ -177,7 +181,7 @@ labs/
   lab-01/README.md             # guia detalhado de API REST
   lab-02/README.md             # guia detalhado de S3
   lab-03/README.md             # guia detalhado de processamento central
-  lab-04/README.md             # operações (a completar)
+  lab-04/README.md             # guia detalhado de operações
 assets/
   architectures/              # diagramas de referência
   screenshots/lab-01..04/     # capturas numeradas
@@ -191,6 +195,8 @@ Oque_Iremos_Fazer_Para_Documentar.md
 - [Guia para iniciantes](./docs/conceitos-fundamentais.md)
 - [Inventário de evidências — Labs 01 e 02](./docs/inventario-evidencias-labs-01-02.md)
 - [Inventário de evidências — Lab 03](./docs/inventario-evidencias-lab-03.md)
+- [Inventário de evidências — Lab 04](./docs/inventario-evidencias-lab-04.md)
+- [Revisão integrada — contratos, recursos e evidências](./docs/arquitetura-integrada.md)
 - [Roteiros e documentação complementar](./docs/README.md)
 - [Políticas e instruções de sanitização](./policies/README.md)
 - [Plano mestre](./Oque_Iremos_Fazer_Para_Documentar.md)
@@ -205,6 +211,8 @@ Os códigos integrais estão nos respectivos capítulos, com explicação de cad
 - <a id="codigo-lambda-02"></a> [Lambda 02 — validação](./labs/lab-01/README.md#codigo-lambda-02)
 - <a id="codigo-lambda-03"></a> [Lambda 03 — arquivos](./labs/lab-02/README.md#codigo-lambda-03)
 - [Lambda 04 — processamento central](./labs/lab-03/README.md#codigo-lambda-04)
+- [Lambda 05 — cancelamento](./labs/lab-04/README.md#codigo-lambda-05)
+- [Lambda 06 — alteração](./labs/lab-04/README.md#codigo-lambda-06)
 - <a id="codigo-politica-sqs"></a> [Política de acesso SQS](./labs/lab-02/README.md#codigo-politica-sqs)
 
 > [!IMPORTANT]
@@ -214,4 +222,4 @@ Projeto desenvolvido por Gabriel Falcão durante a Semana do Desenvolvedor da Es
 
 Se você chegou até aqui, obrigado por acompanhar o diário de bordo! Se encontrar um erro técnico ou uma melhoria possível, a sugestão é bem-vinda. A nuvem tem bastante espaço — inclusive para aprender com os erros. ☁️
 
-**Versão documental 0.4 · 05/12/2026 — Lab 03 documentado.** O README principal apresenta o sistema e os capítulos aprofundam a jornada. A próxima atualização completa o Lab 04.
+**Versão documental 0.5 · 06/12/2026 — quatro laboratórios documentados.** 120 capturas numeradas, quatro diagramas de referência e seis funções Python preservadas. A revisão final de publicação (v1.0) permanece pendente; nenhuma lacuna foi preenchida com evidência inventada.
