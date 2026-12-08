@@ -4,6 +4,12 @@
 
 Versão documental 0.5 — 06/12/2026. Esta revisão organiza os contratos e dependências efetivamente registrados; não é um novo deploy nem uma avaliação de produção.
 
+## Visão geral da arquitetura implementada
+
+[![Arquitetura integrada dos quatro laboratórios](../assets/architectures/overview/banner-aws-order-pipeline-v2.png)](../assets/architectures/overview/banner-aws-order-pipeline-v2.png)
+
+*Representação consolidada dos fluxos documentados. Clique para ampliar; as conexões secundárias estão simplificadas.*
+
 ## Contratos entre os capítulos
 
 | De | Para | Contrato |

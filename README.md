@@ -9,6 +9,10 @@
 ![Event driven](https://img.shields.io/badge/Arquitetura-Event--Driven-7C3AED)
 ![Documentação](https://img.shields.io/badge/Documentação-v0.5-blue)
 
+[![Arquitetura geral integrada dos quatro laboratórios — AWS Serverless Event-Driven Order Pipeline](./assets/architectures/overview/banner-aws-order-pipeline-v2.png)](./assets/architectures/overview/banner-aws-order-pipeline-v2.png)
+
+*Visão geral da implementação documentada: dois canais de ingestão, seis funções Lambda, cinco filas de trabalho, cinco DLQs e duas tabelas DynamoDB. Clique na imagem para ampliar. A configuração das DLQs não implica comprovação de redirecionamento nos testes.*
+
 ## Resumo executivo
 
 | Aspecto | Descrição |
@@ -43,6 +47,8 @@ Imagine uma loja com dois balcões de entrada: um recebe pedidos pela API, outro
 ![Arquitetura geral de referência apresentada pela Escola da Nuvem](./assets/architectures/overview/lab-01-04-arquitetura-completa-serverless.webp)
 
 *Arquitetura de referência fornecida na Escola da Nuvem. A figura mostra o sistema completo; os capítulos destacam as respectivas etapas. Autorização de publicação ainda não verificada.*
+
+A [visão geral integrada em alta resolução](./assets/architectures/overview/banner-aws-order-pipeline-v2.png) está em destaque no início deste README. O desenho abaixo complementa essa visão com o fluxo em Mermaid.
 
 ### Como os componentes se conectam
 
